@@ -1,0 +1,72 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment directories
+.venv/
+venv/
+env/
+.venv.bak/
+
+# Distribution / packaging
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Logs and caches
+*.log
+*.tmp
+*.bak
+.cache/
+*.cache
+
+# IDE settings
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Local data outputs
+frames_raw/
+frames_inpainted/
+frames_enhanced/
+frames_enhanced_fast/
+frames_enhanced*/
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Videos and images (keep GIFs tracked)
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+*.wmv
+*.flv
+*.mpg
+*.mpeg
+*.m4v
+*.ts
+*.m2ts
+*.wav
+*.flac
+*.mp3
+*.m4a
+*.aac
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.tif
+*.tiff
+*.heic
+*.svg
+
+# Session notes
+AI_README.md
